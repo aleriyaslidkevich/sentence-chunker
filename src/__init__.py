@@ -1,0 +1,1 @@
+'''Sentence chunk splitter package.'''

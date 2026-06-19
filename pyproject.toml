@@ -1,0 +1,10 @@
+[project]
+name = 'sentence-chunker'
+version = '0.1.0'
+description = 'Split UTF-8 text into overlapping sentence-boundary chunks.'
+requires-python = '>=3.10'
+authors = [{ name = 'Anton Lindqvist' }]
+license = { text = 'MIT' }
+
+[project.scripts]
+chunker = 'src.chunker:main'
